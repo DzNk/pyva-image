@@ -12,30 +12,30 @@ python.override(minor_mapping = {
 python.single_version_platform_override(
     platform = "x86_64-unknown-linux-gnu",
     python_version = "3.13.18",
-    sha256 = "7bbc44ee15a9fc40f164506682064d1014695a9cbec99e3c1cba7ae7e37a2f4b",
+    sha256 = "aa6943f5b800bd64ce831288bfed16c8b3ceed5a7496184b917f85fc89cfa7a9",
     strip_prefix = "python",
-    urls = ["https://github.com/astral-sh/python-build-standalone/releases/download/20261208/cpython-3.13.18+20261208-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz"],
+    urls = ["https://github.com/astral-sh/python-build-standalone/releases/download/20261210/cpython-3.13.18+20261210-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz"],
 )
 python.single_version_platform_override(
     platform = "aarch64-unknown-linux-gnu",
     python_version = "3.13.18",
-    sha256 = "a430cb35e503b93af0722a968e98e04eeb708b088de08b5c9961efe345cd7083",
+    sha256 = "b1bfe01ff6c4647ae064433f1c05bd25b21984d4d24e12719c8b765bbc8a1bdd",
     strip_prefix = "python",
-    urls = ["https://github.com/astral-sh/python-build-standalone/releases/download/20261208/cpython-3.13.18+20261208-aarch64-unknown-linux-gnu-install_only_stripped.tar.gz"],
+    urls = ["https://github.com/astral-sh/python-build-standalone/releases/download/20261210/cpython-3.13.18+20261210-aarch64-unknown-linux-gnu-install_only_stripped.tar.gz"],
 )
 python.single_version_platform_override(
     platform = "x86_64-unknown-linux-gnu",
     python_version = "3.14.11",
-    sha256 = "93d340a59969c47302e6f8e2a4fd8014d01f83996062dc3c3881a6f57ed86d3e",
+    sha256 = "bb027a7f0d408e7465158d1c3d43af78adc2316ea4479304888064fe5ed5cc0e",
     strip_prefix = "python",
-    urls = ["https://github.com/astral-sh/python-build-standalone/releases/download/20261208/cpython-3.14.11+20261208-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz"],
+    urls = ["https://github.com/astral-sh/python-build-standalone/releases/download/20261210/cpython-3.14.11+20261210-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz"],
 )
 python.single_version_platform_override(
     platform = "aarch64-unknown-linux-gnu",
     python_version = "3.14.11",
-    sha256 = "21f1164afe6e7c5908b46d4b0759bb6dc7d7bb89fb8f1e5bbcdddfd9cd3adb35",
+    sha256 = "88836ac078fa09dfc529bcf15bbd94956fb96000bd656cb1b5f78a01bffc1de2",
     strip_prefix = "python",
-    urls = ["https://github.com/astral-sh/python-build-standalone/releases/download/20261208/cpython-3.14.11+20261208-aarch64-unknown-linux-gnu-install_only_stripped.tar.gz"],
+    urls = ["https://github.com/astral-sh/python-build-standalone/releases/download/20261210/cpython-3.14.11+20261210-aarch64-unknown-linux-gnu-install_only_stripped.tar.gz"],
 )
 python.toolchain(python_version = "3.13")
 python.toolchain(python_version = "3.14")
